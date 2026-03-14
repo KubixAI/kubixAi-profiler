@@ -22,17 +22,7 @@ npm install
 
 # Start development server
 npm run dev
-
-# Open http://localhost:3000 and drop your .nvprof files!
 ```
-
-## Live Demo
-
-**[Try Kubix Profiler](https://profiler.kubixai.co)** - Upload your profiling files instantly
-
-## Demo
-
-<img src="public/demo.png" alt="Kubix Profiler Demo - Interactive timeline, flame graph, and heatmap visualizations" width="100%"/>
 
 ## Features
 
